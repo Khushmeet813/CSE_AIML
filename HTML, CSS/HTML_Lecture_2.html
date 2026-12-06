@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- 1. HTML Page Structure -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML Lecture 2 - My Blog</title>
+
+</head>
+
+<body>
+
+    <!-- 2. DIV TAG -- Div is a block-level container used to group HTML elements -->
+
+    <div>
+        <h1>Welcome to My Blog</h1>
+        <p>This is an example of a div tag.</p>
+    </div>
+
+    <hr>
+
+    <!-- 3. SEMANTIC TAGS -- Semantic tags describe the meaning of their content -->
+
+    <header>
+        <h1>My Personal Website</h1>
+        <p>Learning HTML Step by Step</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About</a> |
+        <a href="#contact">Contact</a> |
+        <a href="#table">Table</a>
+    </nav>
+
+    <main>
+
+        <!-- Article represents independent content -->
+        <article id="home">
+
+            <h2>Welcome to HTML</h2>
+
+            <p>
+                HTML stands for HyperText Markup Language.
+                It is used to create web pages.
+            </p>
+
+        </article>
+
+        <!-- Section groups related content -->
+        <section id="about">
+
+            <h2>About HTML</h2>
+
+            <p>HTML is used to structure website content.</p>
+
+        </section>
+
+        <!-- Aside contains related additional information -->
+        <aside>
+            <h3>Did You Know?</h3>
+            <p>HTML is not a programming language.</p>
+        </aside>
+
+    </main>
+
+    <!-- Footer semantic tag -->
+    <footer id="contact">
+        <p>Contact: example@gmail.com</p>
+        <p>Copyright &copy; 2026 My Website</p>
+    </footer>
+
+    <hr>
+
+    <!-- 4. ADDING INTERNAL LINKS TO WEB PAGE -->
+
+    <h2>Internal Navigation</h2>
+
+    <!-- Links to different sections of the same page -->
+
+    <a href="#home">Go to Home</a>
+    <br>
+
+    <a href="#about">Go to About</a>
+    <br>
+
+    <a href="#table">Go to Student Table</a>
+    <br>
+
+    <a href="#contact">Go to Contact</a>
+
+    <hr>
+
+    <!-- 5. BLOCK VS INLINE ELEMENTS -->
+
+    <h2>Block Elements</h2>
+
+    <!-- Block elements start on a new line and take available width -->
+
+    <div>This is a div block element.</div>
+
+    <p>This is a paragraph block element.</p>
+
+    <h3>This is a heading block element.</h3>
+
+    <hr>
+
+    <h2>Inline Elements</h2>
+
+    <!-- Inline elements occupy only the required space -->
+
+    <p>
+        This is
+        <span>SPAN</span>
+        inline element.
+    </p>
+
+    <p>
+        This is <b>Bold</b> and
+        this is <i>Italic</i> and
+        this is <a href="https://www.google.com">Google Link</a>.
+    </p>
+
+    <hr>
+
+    <!-- 6. TEXT FORMATTING TAGS -->
+
+    <h2>Text Formatting Examples</h2>
+
+    <!-- Bold Text -->
+    <p><b>This is bold text.</b></p>
+
+    <!-- Important Text -->
+    <p><strong>This is strong text.</strong></p>
+
+    <!-- Italic Text -->
+    <p><i>This is italic text.</i></p>
+
+    <!-- Emphasized Text -->
+    <p><em>This is emphasized text.</em></p>
+
+    <!-- Underlined Text -->
+    <p><u>This is underlined text.</u></p>
+
+    <!-- Highlighted Text -->
+    <p><mark>This is highlighted text.</mark></p>
+
+    <!-- Small Text -->
+    <p><small>This is small text.</small></p>
+
+    <!-- Deleted Text -->
+    <p><del>This text is deleted.</del></p>
+
+    <!-- Inserted Text -->
+    <p><ins>This text is inserted.</ins></p>
+
+    <!-- Subscript -->
+    <p>Water Formula: H<sub>2</sub>O</p>
+
+    <!-- Superscript -->
+    <p>Mathematics: X<sup>2</sup></p>
+
+    <hr>
+
+    <!-- 7. SPECIAL CHARACTERS / HTML ENTITIES -->
+
+    <h2>Special Characters</h2>
+
+    <p>Copyright: &copy;</p>
+
+    <p>Registered: &reg;</p>
+
+    <p>Trademark: &trade;</p>
+
+    <p>Less Than: &lt;</p>
+
+    <p>Greater Than: &gt;</p>
+
+    <p>Ampersand: &amp;</p>
+
+    <p>Double Quote: &quot;</p>
+
+    <p>Single Quote: &apos;</p>
+
+    <p>Rupee Symbol: &#8377;</p>
+
+    <p>Space Example: Hello&nbsp;&nbsp;&nbsp;World</p>
+
+    <hr>
+
+    <!-- 8. ADDING TABLES -->
+
+    <h2 id="table">Student Information Table</h2>
+
+    <table border="1">
+
+        <!-- Table Heading -->
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Marks</th>
+        </tr>
+
+        <!-- First Row -->
+        <tr>
+            <td>101</td>
+            <td>Rahul</td>
+            <td>BCA</td>
+            <td>85</td>
+        </tr>
+
+        <!-- Second Row -->
+        <tr>
+            <td>102</td>
+            <td>Aman</td>
+            <td>BCA</td>
+            <td>90</td>
+        </tr>
+
+        <!-- Third Row -->
+        <tr>
+            <td>103</td>
+            <td>Priya</td>
+            <td>BCA</td>
+            <td>88</td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <!-- 9. TABLE ATTRIBUTES AND MORE TABLE TAGS -->
+
+    <h2>Table Using More Attributes</h2>
+
+    <!-- border: Adds table border -->
+    <!-- cellpadding: Adds space inside cells -->
+    <!-- cellspacing: Adds space between cells -->
+    <!-- width: Sets table width -->
+
+    <table border="1"
+           cellpadding="10"
+           cellspacing="5"
+           width="500">
+
+        <!-- Caption gives the table a title -->
+        <caption>College Student Records</caption>
+
+        <!-- Table Header -->
+        <thead>
+            <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+
+        <!-- Table Body -->
+        <tbody>
+
+            <tr>
+                <td>1</td>
+                <td>Khushmeet</td>
+                <td>CSE</td>
+                <td>95</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Rohan</td>
+                <td>IT</td>
+                <td>88</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Simran</td>
+                <td>CSE</td>
+                <td>92</td>
+            </tr>
+
+        </tbody>
+
+        <!-- Table Footer -->
+        <tfoot>
+            <tr>
+                <td colspan="3">Total Students</td>
+                <td>3</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+    <hr>
+
+    <!-- 10. COLSPAN ATTRIBUTE -->
+    <!-- colspan merges multiple columns -->
+
+    <h2>Colspan Example</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th colspan="3">Student Details</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Rahul</td>
+            <td>BCA</td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <!-- 11. ROWSPAN ATTRIBUTE -->
+    <!-- rowspan merges multiple rows -->
+
+    <h2>Rowspan Example</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>Department</th>
+            <th>Student Name</th>
+        </tr>
+
+        <tr>
+            <td rowspan="2">CSE</td>
+            <td>Rahul</td>
+        </tr>
+
+        <tr>
+            <td>Aman</td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <!-- 12. FINAL FOOTER -->
+
+    <footer>
+        <p>Created by Khushmeet</p>
+        <p>HTML Lecture 2 Practice</p>
+    </footer>
+
+</body>
+
+</html>
