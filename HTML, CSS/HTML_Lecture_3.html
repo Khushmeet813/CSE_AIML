@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- 1. Basic HTML Structure -->
+    <meta charset="UTF-8">
+
+    <!-- 2. Viewport Meta Tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 3. Description Meta Tag -->
+    <meta name="description" content="HTML Lecture 3 Form Practice">
+
+    <!-- 4. Keywords Meta Tag -->
+    <meta name="keywords" content="HTML, Forms, Input, Media">
+
+    <!-- 5. Author Meta Tag -->
+    <meta name="author" content="Khushmeet">
+
+    <!-- 6. Title Tag -->
+    <title>HTML Lecture 3 - Forms</title>
+
+    <!-- 7. Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+    <h1>HTML Lecture 3 - Registration Form</h1>
+    <hr>
+
+    <!-- 8. CREATING A SIMPLE FORM -->
+
+    <!-- action: Specifies where form data is sent.,  method: Specifies GET or POST.
+    -->
+
+    <form action="#" method="post">
+
+        <h2>Student Registration Form</h2>
+
+        <!-- 9. TEXT INPUT -->
+
+        <label for="name">Full Name:</label>
+        <input
+            type="text"
+            id="name"
+            name="fullname"
+            placeholder="Enter your name"
+            required
+        >
+
+        <br><br>
+
+        <!-- 10. EMAIL INPUT -->
+
+        <label for="email">Email:</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <br><br>
+
+        <!-- 11. PASSWORD INPUT -->
+
+        <label for="password">Password:</label>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            minlength="6"
+            required
+        >
+
+        <br><br>
+
+        <!-- 12. NUMBER INPUT -->
+
+        <label for="age">Age:</label>
+        <input
+            type="number"
+            id="age"
+            name="age"
+            min="18"
+            max="60"
+            required
+        >
+
+        <br><br>
+
+        <!-- 13. DATE INPUT -->
+
+        <label for="dob">Date of Birth:</label>
+        <input
+            type="date"
+            id="dob"
+            name="dob"
+        >
+
+        <br><br>
+
+        <!-- 14. TELEPHONE INPUT -->
+
+        <label for="phone">Phone Number:</label>
+        <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Enter phone number"
+            pattern="[0-9]{10}"
+            title="Enter exactly 10 digits"
+        >
+
+        <br><br>
+
+        <!-- 15. RADIO BUTTON -->
+
+        <!-- Radio buttons allow only one selection
+             when they have the same name. -->
+
+        <label>Gender:</label>
+
+        <input
+            type="radio"
+            id="male"
+            name="gender"
+            value="Male"
+        >
+        <label for="male">Male</label>
+
+        <input
+            type="radio"
+            id="female"
+            name="gender"
+            value="Female"
+        >
+        <label for="female">Female</label>
+
+        <input
+            type="radio"
+            id="other"
+            name="gender"
+            value="Other"
+        >
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <!-- 16. CHECKBOX -->
+
+        <!-- Checkboxes allow multiple selections. -->
+
+        <label>Favourite Subjects:</label>
+
+        <br>
+
+        <input
+            type="checkbox"
+            id="html"
+            name="subjects"
+            value="HTML"
+        >
+        <label for="html">HTML</label>
+
+        <input
+            type="checkbox"
+            id="css"
+            name="subjects"
+            value="CSS"
+        >
+        <label for="css">CSS</label>
+
+        <input
+            type="checkbox"
+            id="javascript"
+            name="subjects"
+            value="JavaScript"
+        >
+        <label for="javascript">JavaScript</label>
+
+        <br><br>
+
+        <!-- 17. SELECT / DROPDOWN -->
+
+        <label for="course">Select Course:</label>
+
+        <select id="course" name="course" required>
+
+            <option value="">-- Select Course --</option>
+
+            <option value="BCA">BCA</option>
+
+            <option value="BBA">BBA</option>
+
+            <option value="BTech">B.Tech</option>
+
+            <option value="MCA">MCA</option>
+
+        </select>
+
+        <br><br>
+
+        <!-- 18. TEXTAREA -->
+
+        <label for="address">Address:</label>
+
+        <br>
+
+        <textarea
+            id="address"
+            name="address"
+            rows="4"
+            cols="40"
+            placeholder="Enter your address"
+        ></textarea>
+
+        <br><br>
+
+        <!-- 19. FILE INPUT -->
+
+        <label for="photo">Upload Photo:</label>
+
+        <input
+            type="file"
+            id="photo"
+            name="photo"
+            accept="image/*"
+        >
+
+        <br><br>
+
+        <!-- 20. COLOR INPUT -->
+
+        <label for="color">Choose Favourite Color:</label>
+
+        <input
+            type="color"
+            id="color"
+            name="color"
+        >
+
+        <br><br>
+
+        <!-- 21. RANGE INPUT -->
+
+        <label for="rating">Rate Our Website:</label>
+
+        <input
+            type="range"
+            id="rating"
+            name="rating"
+            min="1"
+            max="10"
+        >
+
+        <br><br>
+
+        <!-- 22. TIME INPUT -->
+
+        <label for="time">Preferred Time:</label>
+
+        <input
+            type="time"
+            id="time"
+            name="time"
+        >
+
+        <br><br>
+
+        <!-- 23. URL INPUT -->
+
+        <label for="website">Your Website:</label>
+
+        <input
+            type="url"
+            id="website"
+            name="website"
+            placeholder="https://example.com"
+        >
+
+        <br><br>
+
+        <!-- 24. HIDDEN INPUT -->
+
+        <input
+            type="hidden"
+            name="form_id"
+            value="student_registration"
+        >
+
+        <!-- 25. SUBMIT BUTTON -->
+
+        <button type="submit">Submit Form</button>
+
+        <!-- 26. RESET BUTTON -->
+
+        <button type="reset">Reset Form</button>
+
+    </form>
+
+    <hr>
+
+    <!-- 27. FORM VALIDATION EXAMPLE -->
+
+    <h2>Form Validation</h2>
+
+    <form action="#" method="get">
+
+        <!-- required: Field cannot be empty -->
+
+        <label for="username">Username:</label>
+
+        <input
+            type="text"
+            id="username"
+            name="username"
+            required
+            minlength="3"
+            maxlength="15"
+        >
+
+        <br><br>
+
+        <!-- min and max: Number range validation -->
+
+        <label for="marks">Marks:</label>
+
+        <input
+            type="number"
+            id="marks"
+            name="marks"
+            min="0"
+            max="100"
+            required
+        >
+
+        <br><br>
+
+        <!-- pattern: Checks input against a pattern -->
+
+        <label for="mobile">Mobile Number:</label>
+
+        <input
+            type="text"
+            id="mobile"
+            name="mobile"
+            pattern="[0-9]{10}"
+            title="Enter a 10 digit mobile number"
+            required
+        >
+
+        <br><br>
+
+        <!-- maxlength and minlength -->
+
+        <label for="message">Message:</label>
+
+        <input
+            type="text"
+            id="message"
+            name="message"
+            minlength="5"
+            maxlength="30"
+        >
+
+        <br><br>
+
+        <button type="submit">Check Validation</button>
+
+    </form>
+
+    <hr>
+
+    <!-- 28. MEDIA TAGS -->
+
+    <h2>Adding Audio</h2>
+
+    <!-- Audio tag adds sound to webpage.
+         Replace song.mp3 with your audio file. -->
+
+    <audio controls>
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <h2>Adding Video</h2>
+
+    <!-- Video tag adds video to webpage.
+         Replace video.mp4 with your video file. -->
+
+    <video width="400" height="250" controls>
+
+        <source src="video.mp4" type="video/mp4">
+
+        Your browser does not support video.
+
+    </video>
+
+    <hr>
+
+    <!-- 29. IFRAME TAG -->
+
+    <h2>Adding External Webpage</h2>
+
+    <iframe
+        src="https://www.example.com"
+        width="400"
+        height="200"
+        title="Example Website"
+    ></iframe>
+
+    <hr>
+
+    <!-- 30. FOOTER -->
+
+    <footer>
+        <p>Created by Khushmeet</p>
+        <p>HTML Lecture 3 Practice</p>
+    </footer>
+
+</body>
+
+</html>
